@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>TETHERLIGHT — a space exploration game on VESKA-9</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2a1a08; }
+  #game { position: fixed; inset: 0; margin: auto; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Tetherlight: drive rover KITE-1 across planet VESKA-9, tethered to lander ANCHOR by a power cable, scan six sites and haul 100 ore home before the solar storm"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
